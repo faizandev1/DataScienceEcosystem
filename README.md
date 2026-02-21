@@ -5,7 +5,7 @@ This project helps improve road safety by detecting signs of sleep during drivin
 
 ---
 
-## 📌 Overview
+##  Overview
 
 This model is trained on a labeled dataset of driver face images.  
 It learns visual patterns such as:
